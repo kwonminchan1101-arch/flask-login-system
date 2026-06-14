@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard - Login System{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <div class="navbar">
+        <h2>Dashboard</h2>
+        <div>
+            <a href="/dashboard/profile">Profile</a>
+            <a href="/auth/logout">Logout</a>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="card">
+            <h1>Welcome, {{ session.username }}! 👋</h1>
+            
+            <div style="margin-top: 30px;">
+                <h3 style="color: #333; margin-bottom: 15px;">Account Information</h3>
+                <p><strong>Username:</strong> {{ session.username }}</p>
+                <p><strong>Email:</strong> {{ session.email }}</p>
+                <p style="margin-top: 20px; color: #666; font-size: 14px;">You are successfully logged in!</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
